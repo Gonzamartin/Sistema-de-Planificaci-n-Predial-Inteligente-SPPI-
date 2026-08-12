@@ -1,0 +1,13 @@
+# Archivos de datos del usuario
+mi_campo.kml
+*.kml
+
+# Reportes y entregables generados por el SPPI
+*.html
+*.csv
+*.txt
+
+# Archivos temporales de Python y del sistema
+__pycache__/
+*.pyc
+.DS_Store
